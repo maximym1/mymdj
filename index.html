@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>M&M DJ — DJs, Sonido & Producción</title>
+  <meta name="theme-color" content="#000000">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#inicio">M&M DJ</a>
+      <div class="nav-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#videos">Videos</a>
+        <a class="wa-inline" href="https://wa.me/5493564419955" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__inner container">
+        <div class="hero__copy">
+          <h1 class="headline">Nos mueve la música</h1>
+          <p class="lead">DJs, sonido e iluminación para eventos con identidad.</p>
+          <div class="hero__cta">
+            <a href="#videos" class="btn">Ver videos</a>
+            <a href="https://wa.me/5493564419955" class="btn btn--ghost" target="_blank" rel="noopener">WhatsApp</a>
+          </div>
+        </div>
+        <figure class="hero__media">
+          <div class="hero-badge">
+            <img src="./logo.jpeg" alt="M&M DJ — Logo" width="300" height="300" loading="eager">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section container">
+      <header class="section__head">
+        <h2>Servicios</h2>
+        <p>Casamientos • Corporativos • Fiestas de XV</p>
+      </header>
+      <div class="cards">
+        <article class="card"><img src="./casam.jpg" alt=""><div class="card__body"><h3>Casamientos</h3></div></article>
+        <article class="card"><img src="./corpo.jpg" alt=""><div class="card__body"><h3>Corporativos</h3></div></article>
+        <article class="card"><img src="./xv.jpg"    alt=""><div class="card__body"><h3>Fiestas de XV</h3></div></article>
+      </div>
+    </section>
+
+    <!-- VIDEOS -->
+    <section id="videos" class="section container">
+      <header class="section__head">
+        <h2>Videos</h2>
+        <p>Recaps y sesiones.</p>
+      </header>
+      <div class="video-grid" id="videoGrid">
+        <article class="video-card"><div class="video-frame">
+          <video preload="metadata" controls playsinline>
+            <source src="./videos/video1.mp4" type="video/mp4">
+          </video>
+        </div></article>
+        <article class="video-card"><div class="video-frame">
+          <video preload="metadata" controls playsinline>
+            <source src="./videos/video2.mp4" type="video/mp4">
+          </video>
+        </div></article>
+        <article class="video-card"><div class="video-frame">
+          <video preload="metadata" controls playsinline>
+            <source src="./videos/video3.mp4" type="video/mp4">
+          </video>
+        </div></article>
+        <article class="video-card"><div class="video-frame">
+          <video preload="metadata" controls playsinline>
+            <source src="./videos/video4.mp4" type="video/mp4">
+          </video>
+        </div></article>
+      </div>
+    </section>
+
+    <!-- Botón música + audio oculto -->
+    <button class="music-toggle off" id="musicBtn" type="button" aria-label="Música de fondo">
+      <span class="icon"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg></span>
+    </button>
+    <audio id="bgMusic" src="./audio/bg.mp3" preload="none" loop></audio>
+
+    <!-- FAB WhatsApp -->
+    <a class="wa-fab" href="https://wa.me/5493564419955" target="_blank" rel="noopener" aria-label="WhatsApp">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.01 3C9.38 3 4 8.38 4 15.01c0 2.11.55 4.09 1.52 5.82L4 29l8.35-1.47A11.96 11.96 0 0 0 28 15.99C28 8.38 22.64 3 16.01 3Zm6.99 17.27c-.29.82-1.69 1.58-2.36 1.62-.61.04-1.4.06-2.27-.14-.52-.12-1.19-.39-2.06-.77-3.62-1.58-5.98-5.29-6.16-5.54-.18-.25-1.47-1.95-1.47-3.72 0-1.77.93-2.64 1.26-3 .33-.36.72-.45.96-.45.24 0 .48.01.69.01.22 0 .52-.1.81.62.29.72 1 2.49 1.09 2.67.09.18.15.39.03.63-.12.24-.18.39-.36.6-.18.21-.39.47-.56.64-.18.17-.37.37-.16.73.21.36.94 1.54 2.02 2.5 1.39 1.23 2.56 1.62 2.92 1.8.36.18.57.15.78-.09.21-.24.9-1.05 1.14-1.41.24-.36.48-.3.81-.18.33.12 2.1.99 2.46 1.17.36.18.6.27.69.42.09.15.09.87-.2 1.69Z" fill="currentColor"/></svg>
+    </a>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer__inner">
+      <p>© 2025 M&M DJ</p>
+      <nav class="footer__links">
+        <a href="#servicios">Servicios</a>
+        <a href="#videos">Videos</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
